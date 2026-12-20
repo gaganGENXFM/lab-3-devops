@@ -1,0 +1,16 @@
+{
+  "name": "security-checks-in-cicd-pipelines",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A sample Express app demonstrating basic CI/CD security checks.",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "node --test",
+    "audit": "npm audit --audit-level=high"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "helmet": "^8.1.0"
+  }
+}
